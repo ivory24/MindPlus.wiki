@@ -1,8 +1,12 @@
 
+***
+
 Qt中的min函数和VS中的min函数冲突的解决办法，通过括号区分
 http://blog.csdn.net/zqf_office/article/details/24456069
+
 信号和槽
 http://blog.csdn.net/digu/article/details/1800109
+
 linux--gcc编译的代码移植到windows平台
 主要是文件编码格式
 linux的编码格式和windows的编码不相同，
