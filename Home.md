@@ -13,4 +13,6 @@ linux的编码格式和windows的编码不相同，
 所以需要把代码的编码格式修改成unicode(utf-8带签名)，
 通过文件高级保存选项。
 
+运行 qmake -r -tp  vc Mind.pro
+
 
